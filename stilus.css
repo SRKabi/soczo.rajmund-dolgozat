@@ -35,10 +35,11 @@ h3{
     color: hsl(150, 100%, 26%);
     background-color: rgb(235, 235, 235);
     padding: 10px;
-    margin: 0;
+    margin-bottom: 5px;
 }
 
 article{
+    margin: 5px;
     grid-area: ar;
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -50,6 +51,7 @@ img{
 
 aside{
     grid-area: as;
+    margin: 10px;
 }
 
 footer{
@@ -62,9 +64,6 @@ div{
 }
 
 @media screen and (max-width:700px) {
-    *{
-        max-width: 100%;
-    }
     main{
         display: grid;
         grid-template-columns: 1fr;
