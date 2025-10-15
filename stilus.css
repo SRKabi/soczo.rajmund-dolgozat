@@ -55,3 +55,27 @@ footer{
     grid-area: f;
     text-align: center;
 }
+
+div{
+    margin: 5px;
+}
+
+@media screen and (max-width:700px) {
+    *{
+        max-width: 100%;
+    }
+    main{
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-areas:
+        "h"
+        "n"
+        "ar"
+        "as"
+        "f";
+    }
+    nav{
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+}
