@@ -1,17 +1,17 @@
 *{
     font-family: Arial, Helvetica, sans-serif;
-    max-width: 1000px;
+    max-width: 95%;
 }
 
 main{
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     grid-template-areas:
-    h h h,
-    ar ar as,
-    f f f;
+    "h h h"
+    "n n n"
+    "ar ar as"
+    "f f f";
 }
-
 
 header{
     grid-area: h;
@@ -21,11 +21,13 @@ header{
 nav{
     grid-area: n;
     background-color: hsl(150, 100%, 26%);
+    padding: 20px;
 }
 
 a{
     color: white;
     text-decoration: none;
+    margin: 10px;
 }
 
 h3{
@@ -33,6 +35,19 @@ h3{
 }
 
 article{
+    grid-area: ar;
     display: grid;
-    grid-column: 1fr 1fr;
+    grid-template-columns: 1fr 1fr;
+}
+
+img{
+    max-width: 100%;
+}
+
+aside{
+    grid-area: as;
+}
+
+footer{
+    grid-area: f;
 }
