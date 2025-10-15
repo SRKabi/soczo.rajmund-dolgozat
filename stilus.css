@@ -4,14 +4,22 @@
 }
 
 main{
-
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-areas:
+    h h h,
+    ar ar as,
+    f f f;
 }
 
+
 header{
+    grid-area: h;
     color: hsl(150, 100%, 26%);
 }
 
 nav{
+    grid-area: n;
     background-color: hsl(150, 100%, 26%);
 }
 
