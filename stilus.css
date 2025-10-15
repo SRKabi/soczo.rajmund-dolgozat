@@ -1,6 +1,5 @@
 *{
     font-family: Arial, Helvetica, sans-serif;
-    max-width: 95%;
 }
 
 main{
@@ -11,6 +10,8 @@ main{
     "n n n"
     "ar ar as"
     "f f f";
+    margin-left: 8%;
+    margin-right: 8%;
 }
 
 header{
@@ -34,7 +35,7 @@ h3{
     color: hsl(150, 100%, 26%);
     background-color: rgb(235, 235, 235);
     padding: 10px;
-    margin: none;
+    margin: 0;
 }
 
 article{
