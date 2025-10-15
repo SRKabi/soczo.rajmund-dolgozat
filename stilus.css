@@ -1,0 +1,30 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+    max-width: 1000px;
+}
+
+main{
+
+}
+
+header{
+    color: hsl(150, 100%, 26%);
+}
+
+nav{
+    background-color: hsl(150, 100%, 26%);
+}
+
+a{
+    color: white;
+    text-decoration: none;
+}
+
+h3{
+    color: hsl(150, 100%, 26%);
+}
+
+article{
+    display: grid;
+    grid-column: 1fr 1fr;
+}
