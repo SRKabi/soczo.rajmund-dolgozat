@@ -32,6 +32,9 @@ a{
 
 h3{
     color: hsl(150, 100%, 26%);
+    background-color: rgb(235, 235, 235);
+    padding: 10px;
+    margin: none;
 }
 
 article{
@@ -50,4 +53,5 @@ aside{
 
 footer{
     grid-area: f;
+    text-align: center;
 }
